@@ -1,3 +1,6 @@
+<!-- markdownlint-disable-next-line MD033 -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/casino-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/casino-light.png" width="96"></picture>
+
 # Casino
 
 Two tables that live in GitHub Actions, played by whoever turns up: [blackjack](#blackjack) against a dealer, and [baccarat](#baccarat) (punto banco) against a shoe. Nothing to install, and no account beyond the one you already have: every decision or bet is an issue, and both tables are this file.
